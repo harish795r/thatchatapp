@@ -1,0 +1,4 @@
+{"t":"2026-12-10T05:25:38.553Z","type":"chat_started"}
+{"t":"2026-12-10T05:25:38.554Z","type":"joined","slot":"A"}
+{"t":"2026-12-10T05:25:58.011Z","type":"joined","slot":"B"}
+{"t":"2026-12-10T05:26:03.368Z","type":"chat_ended","reason":"slot B left"}

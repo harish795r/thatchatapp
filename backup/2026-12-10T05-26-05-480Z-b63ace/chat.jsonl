@@ -1,0 +1,7 @@
+{"t":"2026-12-10T05:26:05.481Z","type":"chat_started"}
+{"t":"2026-12-10T05:26:05.482Z","type":"joined","slot":"A"}
+{"t":"2026-12-10T05:26:11.640Z","type":"joined","slot":"B"}
+{"t":"2026-12-10T05:26:41.117Z","type":"text","from":"B","text":"hi","ts":1796880401117}
+{"t":"2026-12-10T05:26:45.481Z","type":"text","from":"B","text":"wasssuppppppppp","ts":1796880405481}
+{"t":"2026-12-10T05:27:00.475Z","type":"text","from":"B","text":"mybaddd","ts":1796880420475}
+{"t":"2026-12-10T05:27:01.331Z","type":"chat_ended","reason":"slot A left"}
