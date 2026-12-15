@@ -1,0 +1,22 @@
+{"t":"2026-12-15T18:45:41.460Z","type":"chat_started"}
+{"t":"2026-12-15T18:45:41.461Z","type":"joined","slot":"A"}
+{"t":"2026-12-15T18:45:45.139Z","type":"joined","slot":"B"}
+{"t":"2026-12-15T18:45:49.146Z","type":"text","from":"B","text":"we","ts":1797360349146}
+{"t":"2026-12-15T18:45:50.386Z","type":"text","from":"B","text":"wewew","ts":1797360350386}
+{"t":"2026-12-15T18:45:51.332Z","type":"text","from":"B","text":"wew","ts":1797360351332}
+{"t":"2026-12-15T18:45:52.497Z","type":"text","from":"B","text":"ewewewe","ts":1797360352497}
+{"t":"2026-12-15T18:45:53.603Z","type":"text","from":"B","text":"wewewe","ts":1797360353603}
+{"t":"2026-12-15T18:45:54.619Z","type":"text","from":"B","text":"wewewe","ts":1797360354619}
+{"t":"2026-12-15T18:45:55.638Z","type":"text","from":"B","text":"wewewe","ts":1797360355638}
+{"t":"2026-12-15T18:45:56.807Z","type":"text","from":"B","text":"wewwe","ts":1797360356807}
+{"t":"2026-12-15T18:45:58.085Z","type":"text","from":"B","text":"nooo","ts":1797360358085}
+{"t":"2026-12-15T18:46:00.862Z","type":"text","from":"B","text":"yeeeeeeeeeee","ts":1797360360862}
+{"t":"2026-12-15T18:46:04.683Z","type":"text","from":"B","text":"jsdfijsdifjsdf","ts":1797360364683}
+{"t":"2026-12-15T18:46:06.175Z","type":"text","from":"B","text":"sfdsfsdfsd","ts":1797360366175}
+{"t":"2026-12-15T18:46:07.970Z","type":"text","from":"A","text":"sdfs","ts":1797360367970}
+{"t":"2026-12-15T18:46:08.963Z","type":"text","from":"A","text":"sdfsd","ts":1797360368963}
+{"t":"2026-12-15T18:46:10.208Z","type":"text","from":"A","text":"ffsdfsdf","ts":1797360370208}
+{"t":"2026-12-15T18:46:12.694Z","type":"text","from":"B","text":"sdfsd","ts":1797360372694}
+{"t":"2026-12-15T18:46:18.602Z","type":"text","from":"B","text":"dfsfds","ts":1797360378602}
+{"t":"2026-12-15T18:46:25.224Z","type":"text","from":"B","text":"jhuhu","ts":1797360385224}
+{"t":"2026-12-15T18:49:17.677Z","type":"chat_ended","reason":"slot A left"}

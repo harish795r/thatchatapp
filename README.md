@@ -2,6 +2,8 @@
 
 Two-person throwaway chat. Server-side password, image paste, chat wiped when either person leaves, full backup kept on the server.
 
+While the chat tab is open, the other person's new messages can raise a desktop notification if you click **Enable desktop alerts** (browser permission required; HTTPS or localhost). Alerts are skipped while you are already looking at the tab.
+
 ## Run locally
     npm install
     CHAT_PASSWORD=your-long-password node server.js      # Windows PowerShell: $env:CHAT_PASSWORD="..."; node server.js

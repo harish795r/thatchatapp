@@ -1,0 +1,8 @@
+{"t":"2026-12-15T18:40:20.827Z","type":"chat_started"}
+{"t":"2026-12-15T18:40:20.828Z","type":"joined","slot":"A"}
+{"t":"2026-12-15T18:40:25.063Z","type":"joined","slot":"B"}
+{"t":"2026-12-15T18:41:06.813Z","type":"image","from":"B","id":"53ed93084546cbcd","ts":1797360066811,"file":"53ed93084546cbcd.png"}
+{"t":"2026-12-15T18:41:06.814Z","type":"text","from":"B","text":"addsadasdasdasdasdsadasdsaadasdasdasdasdasadasdasdasd","ts":1797360066814}
+{"t":"2026-12-15T18:41:14.456Z","type":"image","from":"B","id":"a1d51178dcdf46ab","ts":1797360074454,"file":"a1d51178dcdf46ab.png"}
+{"t":"2026-12-15T18:41:18.273Z","type":"text","from":"B","text":"waew","ts":1797360078273}
+{"t":"2026-12-15T18:41:22.155Z","type":"text","from":"B","text":"awdawdawdaw","ts":1797360082155}

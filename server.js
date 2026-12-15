@@ -184,6 +184,7 @@ wss.on('connection', (ws, req) => {
   const slot = taken.has('A') ? 'B' : 'A';
   chat.clients.set(ws, slot);
   ws.isAlive = true;
+  ws.isTyping = false;
   ws.on('pong', () => { ws.isAlive = true; });
 
   ws.send(JSON.stringify({ type: 'welcome', slot, history: chat.messages, peers: chat.clients.size }));
@@ -197,7 +198,11 @@ wss.on('connection', (ws, req) => {
     const from = chat.clients.get(ws);
     const ts = Date.now();
 
-    if (msg.type === 'text' && typeof msg.text === 'string') {
+    if (msg.type === 'typing' && typeof msg.typing === 'boolean') {
+      if (ws.isTyping === msg.typing) return;
+      ws.isTyping = msg.typing;
+      broadcast({ type: 'typing', from, typing: msg.typing });
+    } else if (msg.type === 'text' && typeof msg.text === 'string') {
       const text = msg.text.slice(0, MAX_TEXT).trim();
       if (!text) return;
       const m = { type: 'text', from, text, ts };
